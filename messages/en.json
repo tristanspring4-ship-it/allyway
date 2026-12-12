@@ -1,0 +1,16 @@
+{
+  "Metadata": {
+    "title": "Allyway",
+    "description": "An open source map of LGBTQ+-friendly places."
+  },
+  "Home": {
+    "languageLabel": "Language",
+    "tagline": "An open source map of LGBTQ+-friendly places.",
+    "intro": "Bars, cafés, doctors, therapists, associations, shelters, events: places where you can just be yourself, listed and reviewed by the community.",
+    "privacyTitle": "Privacy first",
+    "privacyPlaces": "We store places, never people.",
+    "privacyLocation": "Your location is never stored.",
+    "privacyAnonymous": "No public profiles. Reviews are anonymous.",
+    "status": "Allyway is just getting started. The map is coming soon."
+  }
+}

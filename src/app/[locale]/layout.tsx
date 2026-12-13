@@ -5,6 +5,10 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
+// Only /en and /fr exist. Anything else (e.g. /foo.bar, which the proxy
+// doesn't touch) is a 404 before the layout or page run.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
